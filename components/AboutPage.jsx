@@ -5,8 +5,8 @@ import Link from "next/link";
 import Image from "next/image";
 import "./AboutPage.css";
 import dhavalImg from "@/assets/dhavalsir1.jpeg";
-import rahulImg from "@/assets/rahul.jpg";
-import arjunImg from "@/assets/arjun.jpg";
+import rahulImg from "@/assets/rahul1.jpg";
+import arjunImg from "@/assets/arjun1.jpg";
 import {
   FiArrowRight,
   FiCheck,
@@ -455,7 +455,8 @@ export default function AboutPage({ employees = [] }) {
             </div>
           </div>
 
-          {/* Meet Our Team & Extended Ecosystem Section */}
+          {/* Meet Our Team & Extended Ecosystem Section (temporarily commented out) */}
+          {/*
           <div className="about-white-card section-card leadership-section-card" id="team">
             <div className="card-top-tag">Collaborative Platform</div>
             <h2 className="card-section-title">Our Team & Professional Network</h2>
@@ -573,6 +574,7 @@ export default function AboutPage({ employees = [] }) {
               </div>
             )}
           </div>
+          */}
 
           {/* Bottom Call to Action Card */}
           <div className="about-white-card cta-summary-card">
